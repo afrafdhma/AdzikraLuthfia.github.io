@@ -1,5 +1,19 @@
 # Halo, saya Adzikra Luthfia Agustoni!
-Saya merupakan mahasiswi Politeknik Statistika STIS tingkat 1 yang bergerak pada bidang Komputasi Statistik. Saya memiliki ketertarikan yang kuat pada rancangan coding dan dunia web development.
-# Proyek Python
-- Logika pemrograman: https://github.com/iluuvayyyaa/ETS1_21-Oktober-2026.git
-Thank You ! <3
+
+Saya merupakan mahasiswi Politeknik Statistika STIS tingkat 1 program studi Komputasi Statistik. Saya memiliki ketertarikan pada pemrograman, analisis data statistik, serta pengembangan web.
+
+## Proyek Python (Logika & Control Flow)
+Berikut kumpulan notebook Python (Jupyter/Google Colab) yang memuat alur logika, kode, dan outputnya:
+- **[ETS1 - Evaluasi Logika Pemrograman](https://github.com/iluuvayyyaa/ETS1_21-Oktober-2026)** — Implementasi dan evaluasi materi dasar pemrograman.
+- **[M11 - Function](https://github.com/iluuvayyyaa/M11-Function)** — Penggunaan fungsi untuk struktur kode yang modular.
+- **[M9 - While Loop](https://github.com/iluuvayyyaa/M9_While-Loop)** — Logika perulangan berbasis kondisi.
+- **[M8 - For Loop](https://github.com/iluuvayyyaa/M8-ForLoop)** — Logika perulangan terstruktur.
+
+## Analisis Statistik (Minitab)
+- **Studi Kasus / Praktikum Statistik** — Analisis data menggunakan Minitab mulai dari input data dan penkonversian grafik berdasarkan kasus penelitian kedatangan pelanggan di tempat kantin pusat ITS. *(Lampiran file PDF/HTML: menyusul/tambahkan link file jika sudah di-upload)*
+
+## Tools yang Digunakan
+Python • Google Colab • Minitab • Excel / Google Sheets
+
+---
+*Terima kasih sudah berkunjung!*
