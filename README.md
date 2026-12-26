@@ -11,9 +11,8 @@ Berikut kumpulan notebook Python (Jupyter/Google Colab) yang memuat alur logika,
 
 ## Analisis Statistik (Minitab)
 - **Studi Kasus / Praktikum Statistik** — Analisis data menggunakan Minitab mulai dari input data dan penkonversian grafik berdasarkan kasus penelitian kedatangan pelanggan di tempat kantin pusat ITS.
-**M3 — Distribusi Diskrit (Minitab):**
-  - [Laporan Output (PDF)](./minitab/m3-distribusi-diskrit/M3-Distribusi-Diskrit.pdf)
-  - [Project Minitab (.mpx)](./minitab/m3-distribusi-diskrit/Minitab%20M3%20Distribusi%20Diskrit.mpx)
+**M3 — Distribusi Diskrit
+  - [Project Minitab (.mpx)](https://drive.google.com/file/d/1P5rAA40FDx8DifYIq9tSB-fZHOlvtFnf/view?usp=drivesdk)
 
 ## Tools yang Digunakan
 Python • Google Colab • Minitab • Excel / Google Sheets
